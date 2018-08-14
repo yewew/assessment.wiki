@@ -5,3 +5,5 @@
 ### 制約事項
 Chrome でしか動作しません。
 
+[こちら](Result)
+[こちら](http://google.com)
